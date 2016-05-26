@@ -1,1 +1,1 @@
-SID <long/string> : hash-16 result for storing user login id in cookie 
+SID [long/string] : hash-16 result for storing user login id in cookie 
