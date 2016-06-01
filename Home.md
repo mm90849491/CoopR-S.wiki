@@ -1,4 +1,4 @@
-SFU 2016 Spring - CMPT276 team project
+SFU 2016 Summer - CMPT276 team project
 ---
 For in group discussion:
 
