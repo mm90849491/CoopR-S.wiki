@@ -1,6 +1,6 @@
 SFU 2016 Summer - CMPT276 team project
 ---
-For in group discussion:
+For group discussion:
 
 [CoopR&S proposal draft](https://docs.google.com/document/d/1q7z_U4W0ZkLjNLd2W1UN9zcDJTxRVDPDKzpF_t6wSeA/edit?usp=sharing)
 
