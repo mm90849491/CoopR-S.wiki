@@ -10,10 +10,11 @@ Optional Tools:
 
 1. Git
 2. Heroku Toolbelt
+3. GitHub Desktop
 
 Procedure(order is important):
 
-1. download following installers: [RailsInstaller(with Ruby version 2.2)](http://railsinstaller.org/en), [Node.js](https://nodejs.org/en/download/), [PostgreSQL](https://www.postgresql.org/download/windows/), [Git for Windows](https://git-scm.com/download/win), [Heroku Toolbelt](https://toolbelt.heroku.com/windows)
+1. download following installers: [RailsInstaller(with Ruby version 2.2)](http://railsinstaller.org/en), [Node.js](https://nodejs.org/en/download/), [PostgreSQL](https://www.postgresql.org/download/windows/), [Git for Windows](https://git-scm.com/download/win), [Heroku Toolbelt](https://toolbelt.heroku.com/windows), [GitHub Desktop](https://desktop.github.com/)
 2. install RailsInstaller, uncheck Git since it is not a full Git integration
 3. install Heroku Toolbelt, uncheck Git since it is not a full Git integration
 4. install PostgreSQL
@@ -31,3 +32,4 @@ Procedure(order is important):
 9. make sure C:\RailsInstaller\Ruby2.2.0\bin\bundler.bat has the right path on the line starting with @, should look like @"C:\RailsInstaller\Ruby2.2.0\bin\ruby.exe"
 10. optional: `git config credential.helper store`
 11. setup PSQL server by "pgAdmin III", roles(users), and database (order is important)
+12. install GitHub Desktop
