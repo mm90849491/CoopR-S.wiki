@@ -21,9 +21,13 @@ Procedure(order is important):
 6. install Node.js
 7. check your Windows environment variable has correct path(My Computer(right click)-> Advance Setting -> Environment Variables -> System EV -> Path) including: C:\RailsInstaller\Ruby2.2.0\bin; C:\Program Files (x86)\Heroku\bin;C:\RailsInstaller(if you changed the path to RailsInstaller/Git)\Git\cmd , make sure you do not have multiple Git pathes
 8. open cmd.exe make sure you don't see any error message for following
+
 `>rails`(just a test)
+
 `>gem install rails`(not really necessary)
+
 `>gem install bundler`
+
 9. make sure C:\RailsInstaller\Ruby2.2.0\bin\bundler.bat has the right path on the line starting with @, should look like @"C:\RailsInstaller\Ruby2.2.0\bin\ruby.exe"
 10. optional: `git config credential.helper store`
 11. setup PSQL server by "pgAdmin III", roles(users), and database (order is important)
